@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 默认主题: 薄荷清新 (Mint Fresh) - 更明亮、高饱和度 */
+    --color-primary: #34D399; /* Emerald 400 */
+    --color-primary-50: #ECFDF5;
+    --color-primary-100: #D1FAE5;
+    --color-primary-200: #A7F3D0;
+    --color-primary-300: #6EE7B7;
+    --color-primary-400: #34D399;
+    --color-primary-500: #10B981;
+    --color-primary-600: #059669;
+    --color-primary-700: #047857;
+    --color-primary-800: #065F46;
+    --color-primary-900: #064E3B;
+    
+    --color-secondary: #E0F2F1; /* Teal 50 - 辅助背景 */
+    --color-secondary-light: #F0FDFA;
+    --color-secondary-dark: #CCFBF1;
+    
+    --color-surface: #FFFFFF;
+    --color-surface-soft: #F0FDF4; /* Emerald 50 - 极淡绿背景 */
+    --color-surface-alt: #F7FEE7; /* Lime 50 - 另一种淡背景 */
+    
+    --color-page: #F8FAFC; /* Slate 50 - 页面大背景 */
+    
+    --color-text-heading: #064E3B; /* Emerald 900 */
+    --color-text-body: #065F46; /* Emerald 800 */
+    --color-text-muted: #059669; /* Emerald 600 */
+    --color-text-subtle: #34D399; /* Emerald 400 */
+    --color-text-accent: #F59E0B; /* Amber 500 - 强调色 */
+  }
+
+  .theme-forest {
+    /* 主题2: 森林晨曦 (Forest Calm) - 沉稳、自然 */
+    --color-primary: #22C55E; /* Green 500 */
+    --color-primary-50: #F0FDF4;
+    --color-primary-100: #DCFCE7;
+    --color-primary-200: #BBF7D0;
+    --color-primary-300: #86EFAC;
+    --color-primary-400: #4ADE80;
+    --color-primary-500: #22C55E;
+    --color-primary-600: #16A34A;
+    --color-primary-700: #15803D;
+    --color-primary-800: #166534;
+    --color-primary-900: #14532D;
+    
+    --color-secondary: #E0F2F1;
+    --color-secondary-light: #F0FDFA;
+    --color-secondary-dark: #CCFBF1;
+    
+    --color-surface: #FFFFFF;
+    --color-surface-soft: #F0FDF4;
+    --color-surface-alt: #ECFDF5;
+    
+    --color-page: #FFFFFF;
+    
+    --color-text-heading: #14532D;
+    --color-text-body: #15803D;
+    --color-text-muted: #16A34A;
+    --color-text-subtle: #4ADE80;
+    --color-text-accent: #0EA5E9; /* Sky 500 - 蓝色点缀 */
+  }
+
+  .theme-matcha {
+    /* 主题3: 抹茶拿铁 (Matcha Latte) - 柔和、低饱和 */
+    --color-primary: #84CC16; /* Lime 500 */
+    --color-primary-50: #F7FEE7;
+    --color-primary-100: #ECFCCB;
+    --color-primary-200: #D9F99D;
+    --color-primary-300: #BEF264;
+    --color-primary-400: #A3E635;
+    --color-primary-500: #84CC16;
+    --color-primary-600: #65A30D;
+    --color-primary-700: #4D7C0F;
+    --color-primary-800: #3F6212;
+    --color-primary-900: #365314;
+    
+    --color-secondary: #FEF9C3; /* Yellow 100 */
+    --color-secondary-light: #FEFCE8;
+    --color-secondary-dark: #FEF08A;
+    
+    --color-surface: #FFFFFF;
+    --color-surface-soft: #F7FEE7;
+    --color-surface-alt: #FAFAF9; /* Stone 50 */
+    
+    --color-page: #FAFAF9; /* Stone 50 */
+    
+    --color-text-heading: #365314;
+    --color-text-body: #3F6212;
+    --color-text-muted: #65A30D;
+    --color-text-subtle: #84CC16;
+    --color-text-accent: #FB923C; /* Orange 400 - 暖色点缀 */
+  }
+}
